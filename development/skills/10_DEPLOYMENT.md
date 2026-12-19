@@ -6,7 +6,7 @@
 
 ## What the specs say
 
-`stray-specs/git-guidelines.md` describes a maturity flow: `main` development → `beta` system testing → `release` independent integration testing and candidate approval → production. It requires release tags to identify exact tested commits on `release`, and production approval to be separate. Product prefixes (`WCN`, `BCN`, `ACN`, `SCN`) and identity fields are placeholders, not approved Stray tags.
+`stray-specs/development/git-guidelines.md` describes a maturity flow: `main` development → `beta` system testing → `release` independent integration testing and candidate approval → production. It requires release tags to identify exact tested commits on `release`, and production approval to be separate. Product prefixes (`WCN`, `BCN`, `ACN`, `SCN`) and identity fields are placeholders, not approved Stray tags.
 
 ## What is not verified
 

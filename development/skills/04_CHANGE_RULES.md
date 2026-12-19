@@ -6,7 +6,7 @@
 
 ## Verifiable lockstep sets
 
-No implemented mirrored constants, enums, registries, API contracts, or tests can be inventoried. `db-schema/v1.0.0.sql` defines a proposed server schema, but no local SQLite schema or sync implementation is present. Do not treat the following candidates as proven runtime lockstep sets:
+No implemented mirrored constants, enums, registries, API contracts, or tests can be inventoried. `stray-specs/design/db-schema/v1.0.0.sql` defines a proposed server schema, but no local SQLite schema or sync implementation is present. Do not treat the following candidates as proven runtime lockstep sets:
 
 | Candidate boundary | Evidence and required confirmation | Miss → |
 |---|---|---|
@@ -21,7 +21,7 @@ No implemented mirrored constants, enums, registries, API contracts, or tests ca
 2. Identify shared fields, enums, errors, and validation rules by searching the actual source and schema.
 3. Update producers, consumers, and contract tests together; document migrations and any compatibility window.
 4. Test each affected client and the integration boundary. The available test strategy is currently unknown (see 11).
-5. Keep forward migrations in `db-migrations/` on the patch sequence and exported full snapshots in `db-schema/` on the minor sequence (see `db-design-choices.md` §10).
+5. Keep forward migrations in `stray-specs/development/db-migrations/` on the patch sequence and exported full snapshots in `stray-specs/design/db-schema/` on the minor sequence (see `stray-specs/design/db-design-choices.md` §10).
 6. Add a verified runtime set here with numbered paths and explicit `Miss →` consequences once implementation exists.
 
 No product-specific incident or hidden coupling could be verified; see 06 #1.

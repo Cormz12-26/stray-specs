@@ -18,14 +18,21 @@ stray-ecosystem/
     AGENTS.md
   stray-specs/
     AGENTS.md
-    business-logic-v1.0.md
-    business-logic-v1.1-proposed.md
-    db-design-choices.md
-    db-schema/
-      v1.0.0.sql
-    git-guidelines.md
-    sense-making.md
-    skills/                 # this knowledge set
+    planning/
+      sense-making.md
+    analysis/
+      business-logic-v1.0.md
+      business-logic-v1.1-proposed.md
+    design/
+      db-design-choices.md
+      db-schema/
+        v1.0.0.sql
+    development/
+      git-guidelines.md
+      skills/                 # this knowledge set
+    deployment/
+    testing/
+    maintenance/
 ```
 
 Each product/specs directory has its own `main` branch and an initial documentation commit. The three app directories contain only `AGENTS.md`; no application source, build files, tests, CI files, or manifests were present. The v1.1 business logic and v1.0.0 SQL are proposals, not deployed implementation.
@@ -33,8 +40,8 @@ Each product/specs directory has its own `main` branch and an initial documentat
 ## Placement rules
 
 - Put API implementation in `stray-api`, Android implementation in `stray-android`, and web implementation in `stray-web` only after confirming each project's actual scaffold and local instructions.
-- Keep ecosystem requirements and engineering knowledge in `stray-specs`; this handoff explicitly places reusable skills in `stray-specs/skills/`.
-- Keep full Supabase SQL snapshots in `stray-specs/db-schema/` and forward migrations in `stray-specs/db-migrations/`; follow the version rules in `db-design-choices.md` §10.
+- Keep ecosystem requirements and engineering knowledge in `stray-specs`; this handoff explicitly places reusable skills in `stray-specs/development/skills/`.
+- Keep full Supabase SQL snapshots in `stray-specs/design/db-schema/` and forward migrations in `stray-specs/development/db-migrations/`; follow the version rules in `stray-specs/design/db-design-choices.md` §10.
 - Do not invent subdirectory names or move files based on this provisional tree. Follow the framework's established layout when code is added.
 
 ## Naming

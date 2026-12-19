@@ -6,7 +6,7 @@
 
 ## Stated requirements (not implementation evidence)
 
-`business-logic-v1.1-proposed.md` proposes Google Sign-In, privacy-by-design, Data Privacy Act review, location protection, retention limits, no per-user trails, aggregation thresholds, and no MVP data resale. These are requirements, not proof of implementation.
+`stray-specs/analysis/business-logic-v1.1-proposed.md` proposes Google Sign-In, privacy-by-design, Data Privacy Act review, location protection, retention limits, no per-user trails, aggregation thresholds, and no MVP data resale. These are requirements, not proof of implementation.
 
 ## Threat model status
 

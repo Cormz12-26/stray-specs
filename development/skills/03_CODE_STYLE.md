@@ -7,7 +7,7 @@
 ## Verified conventions
 
 - The root and component `AGENTS.md` files give repository descriptions, not formatting or implementation rules.
-- `stray-specs/git-guidelines.md` specifies commit subjects as `scope: Imperative summary`: sentence case, no final period, and no more than 50 characters. A body is optional and should explain why, wrapping at 72 characters.
+- `stray-specs/development/git-guidelines.md` specifies commit subjects as `scope: Imperative summary`: sentence case, no final period, and no more than 50 characters. A body is optional and should explain why, wrapping at 72 characters.
 - The Git guideline's product scopes and identity (`code-name-*`, `Code Name`, `CN`) are uncustomized placeholders. Do not copy them as actual Stray commit scopes or release prefixes without a project decision.
 - The same guideline says AI agents should not be commit authors. If a commit is later requested, follow that rule; do not create one as part of this documentation task.
 

@@ -359,10 +359,10 @@ The SQL file names distinguish forward migrations from complete exported snapsho
 
 | Artifact | Version sequence | Purpose |
 |---|---|---|
-| `db-migrations/v1.0.1.sql`, `v1.0.2.sql`, … | Increment the patch component for each forward schema change. | Developer/agent-authored, additive, idempotent changes applied to the current server schema. Never edit an applied migration; add the next patch. |
-| `db-schema/v1.0.0.sql`, `v1.1.0.sql`, `v1.2.0.sql`, … | Increment the minor component for each new full export; reset patch to `0`. | Complete Supabase PostgreSQL snapshots for local reference and clean provisioning. The initial `v1.0.0` file is a generated proposal and must be verified against the approved live schema; later snapshots are exported by a developer. |
+| `stray-specs/development/db-migrations/v1.0.1.sql`, `v1.0.2.sql`, … | Increment the patch component for each forward schema change. | Developer/agent-authored, additive, idempotent changes applied to the current server schema. Never edit an applied migration; add the next patch. |
+| `stray-specs/design/db-schema/v1.0.0.sql`, `v1.1.0.sql`, `v1.2.0.sql`, … | Increment the minor component for each new full export; reset patch to `0`. | Complete Supabase PostgreSQL snapshots for local reference and clean provisioning. The initial `v1.0.0` file is a generated proposal and must be verified against the approved live schema; later snapshots are exported by a developer. |
 
-Start with baseline `db-schema/v1.0.0.sql`. This first generated file is not evidence that a
+Start with baseline `stray-specs/design/db-schema/v1.0.0.sql`. This first generated file is not evidence that a
 Supabase project has been provisioned; review and apply it before treating it as the live schema.
 Forward changes from that baseline are
 `v1.0.1`, `v1.0.2`, and so on. The next exported full snapshot is `v1.1.0`, containing the

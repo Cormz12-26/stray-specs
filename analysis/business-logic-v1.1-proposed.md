@@ -1,6 +1,6 @@
 # Business Logic — v1.1 MVP Proposal
 
-**Status:** Proposed; this document does not replace `business-logic-v1.0.md`.
+**Status:** Proposed; this document does not replace `stray-specs/analysis/business-logic-v1.0.md`.
 
 ## Positioning
 

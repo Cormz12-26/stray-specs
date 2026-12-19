@@ -24,9 +24,9 @@ The API description implies client → API → Supabase and response back to cli
 ## Boundaries and decisions
 
 - The only stated integration dependency is Supabase's database API (API `AGENTS.md`); its exact service and access mode are unspecified.
-- Google Sign-In appears as a system requirement in `business-logic-v1.0.md`; no OAuth client, token exchange, or identity model is present.
-- `business-logic-v1.0.md` remains a template; `business-logic-v1.1-proposed.md` and `db-design-choices.md` describe proposed product and sync decisions. Treat the proposal as intent until approved.
-- `db-schema/v1.0.0.sql` is a proposed Supabase snapshot, not evidence that the schema has been deployed or that a local SQLite schema exists.
+- Google Sign-In appears as a system requirement in `stray-specs/analysis/business-logic-v1.0.md`; no OAuth client, token exchange, or identity model is present.
+- `stray-specs/analysis/business-logic-v1.0.md` remains a template; `stray-specs/analysis/business-logic-v1.1-proposed.md` and `stray-specs/design/db-design-choices.md` describe proposed product and sync decisions. Treat the proposal as intent until approved.
+- `stray-specs/design/db-schema/v1.0.0.sql` is a proposed Supabase snapshot, not evidence that the schema has been deployed or that a local SQLite schema exists.
 - No architecture decision records or documented alternatives were found.
 
 ## Ranked debt register
