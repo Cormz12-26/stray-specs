@@ -1,28 +1,46 @@
-You are a research assistant doing environmental scanning (sense making) for this study.
+# Sense Making
 
-Read the latest business-logic file.
+TITLE: Development of an Android-based community stray-animal directory using React Native for CritterCare
+TEAM: CritterCare
+PERIOD: 2627S1 (2026-08-10 to 2026-12-21)
 
-SOURCES
-- Verify each cited work against the publisher's page or a database and correct authors, year, title, venue, volume, issue, pages and DOI/URL. Find missing reference entries. Use "n.d." if no date exists. Drop any finding whose source you cannot verify.
-- Search the internet for credible, citable sources (peer-reviewed journals, government or intergovernmental reports, books) on the study's focal issue until every factor has at least 3.
-- Never invent a source or finding. Never pad with weak sources to meet the minimum.
+## Key Findings
 
-FACTORS (use exactly one per key finding, spelled exactly as listed): Social, Technological, Economic, Environmental, Political, Legal, Ethical
-
-CRITERIA (whole number 1 to 5, scored independently, no total):
-- Impact: Could the key finding highly disrupt or reshape the proposed solution?
-- Relevance: How likely is the key finding directly tied to the proposed solution?
-- Uncertainty: Is there a high negative confidence on the direction of the key finding?
-- Urgency: Does delayed response poses significant risks?
-
-RULES
-1. Give at least 2 key findings for each of the 7 factors (14 or more in total). A factor may have more.
-2. Key Finding: a concise paraphrase of what the source says, one sentence of at most 256 characters, in your own words. No quotes, no opinion, no study plans or methods.
-3. APA Reference: the full APA 7th edition reference-list entry for the source of that finding, at most 256 characters.
-4. Wrap Key Finding and APA Reference in double quotes, and double any quote inside them ("").
-5. Output only the CSV in a single code block, header first. Nothing before or after it.
-
-OUTPUT (CSV)
-Factor,Key Finding,APA Reference,Impact,Relevance,Uncertainty,Urgency
-
-Save file in `*-specs/planning/sense-making.csv`
+```csv
+Factor,Key Finding,APA Reference,Relevance,Impact,Uncertainty,Urgency
+Social,"Children under 15 represented 36.8% of animal-bite patients recorded at a national infectious-disease center.","Castellano, M. J., Sornillo, J. B., Saito, N., Nishizono, A., & Quiambao, B. (2025). Demographics, injury patterns, and management profile of animal bite cases. PIDSP Journal, 26(1), 3–11. https://doi.org/10.56964/pidspj20252601002",5,4,2,4
+Social,"In a survey of primary-care providers, 59.3% had poor knowledge of rabies prevention and control.","Tubeo-Dilao, N. F. L., Lim, J. G., & Bullo, C. K. (2024). Knowledge, attitude, and practices on rabies prevention and control among primary care providers. PIDSP Journal, 25(1), 54–63. https://doi.org/10.56964/pidspj20242501006",5,4,2,4
+Social,"Dog ownership ranged from 29.2% to 63.2% of households across surveyed Philippine locations.","Chaudhari, A., Kartal, T., Brill, G., Amano, K. J., Lagayan, M. G., & Jorca, D. (2022). Dog ecology and demographics in the Philippines. Animals, 12(1), 105. https://doi.org/10.3390/ani12010105",4,4,3,3
+Social,"In a provider survey, 42.5% reported belief in tandok as a rabies treatment practice.","Tubeo-Dilao, N. F. L., Lim, J. G., & Bullo, C. K. (2024). Knowledge, attitude, and practices on rabies prevention and control among primary care providers. PIDSP Journal, 25(1), 54–63. https://doi.org/10.56964/pidspj20242501006",4,4,2,4
+Social,"Among Filipino respondents in a multinational survey, 89% considered laws protecting animals important.","Sinclair, M., Lee, N. Y. P., Hötzel, M. J., et al. (2022). International perceptions of animals and the importance of their welfare. Frontiers in Animal Science, 3, 960379. https://doi.org/10.3389/fanim.2022.960379",4,3,3,2
+Technological,"Only 48.8% of Philippine households had internet access at home in 2024, with large regional differences.","Philippine Statistics Authority. (2025, July 21). 2024 National Information and Communications Technology Household Survey. https://psa.gov.ph/content/percentage-households-internet-connection-increased-488-percent-2024-two-every-three",5,5,2,4
+Technological,"Among households without internet at home, 58.3% cited service cost as a barrier.","Philippine Statistics Authority. (2025, July 21). 2024 National Information and Communications Technology Household Survey. https://psa.gov.ph/content/percentage-households-internet-connection-increased-488-percent-2024-two-every-three",4,4,2,3
+Technological,"Cellphones were used by 98.8% of Filipino internet users aged 10 and older in the 2024 survey.","Philippine Statistics Authority. (2025, July 21). 2024 National Information and Communications Technology Household Survey. https://psa.gov.ph/content/percentage-households-internet-connection-increased-488-percent-2024-two-every-three",4,4,2,3
+Technological,"A Philippine dog-demography survey used OSM Tracker and EpiCollect5 mobile tools to record field data.","Chaudhari, A., Kartal, T., Brill, G., Amano, K. J., Lagayan, M. G., & Jorca, D. (2022). Dog ecology and demographics in the Philippines. Animals, 12(1), 105. https://doi.org/10.3390/ani12010105",3,3,2,2
+Technological,"A smartphone dual-frequency GNSS method averaged under 10-meter positioning error in Hong Kong urban canyons.","Ng, H. F., Zhang, G., Luo, Y., & Hsu, L. T. (2021). Urban positioning: 3D mapping-aided GNSS using dual-frequency pseudorange measurements from smartphones. Navigation, 68(4), 727–749. https://doi.org/10.1002/navi.448",3,3,3,2
+Economic,"A Davao City model found that reallocating dog vaccination toward low-coverage districts supported the 70% coverage target.","Diamante, E. O., Herrada, N. J., Lachica, Z. P. T., Oguis, G. F. R., Alviola, P. A., & Mata, M. A. E. (2021). Cost optimization of the intensified rabies control program in Davao City. Philippine Journal of Science, 150, 683–692. https://doi.org/10.56899/150.03",4,4,3,3
+Economic,"WHO guidance reports that combining dog vaccination with human post-exposure prophylaxis is more cost-effective than prophylaxis alone.","World Health Organization. (2021). WHO expert consultation on rabies: Third report (WHO Technical Report Series No. 1012). https://www.who.int/publications/i/item/WHO-TRS-1012",3,4,3,3
+Economic,"A reviewed campaign study found charging dog owners reduced vaccination uptake and increased cost per vaccinated dog.","World Health Organization. (2021). WHO expert consultation on rabies: Third report (WHO Technical Report Series No. 1012). https://www.who.int/publications/i/item/WHO-TRS-1012",3,3,3,3
+Economic,"Albay integrated bite-case monitoring recorded more than US$200,000 spent on human rabies vaccines and immunoglobulin over 13 months.","Rysava, K., Espineda, J., Silo, E. A. V., et al. (2022). One health surveillance for rabies: Integrated bite case management in Albay, Philippines. Frontiers in Tropical Diseases, 3, 787524. https://doi.org/10.3389/fitd.2022.787524",4,4,2,4
+Economic,"Filipino households spent an average of ₱1,069.10 monthly on internet connection in 2024.","Philippine Statistics Authority. (2025). 2024 National Information and Communications Technology Household Survey. https://psa.gov.ph/statistics/nicths/node/1684077807",3,3,2,3
+Environmental,"Research on urban grasslands found dog-related effects on biodiversity were generally weak and varied by ecological measure.","Buchholz, S., Seitz, B., Hiller, A., von der Lippe, M., & Kowarik, I. (2021). Impacts of dogs on urban grassland ecosystems. Landscape and Urban Planning, 215, 104201. https://doi.org/10.1016/j.landurbplan.2021.104201",2,2,3,2
+Environmental,"Camera-trap research in Madagascar documented dogs preying on wildlife, with predation varying across park zones.","Merz, N., Pavoine, S., Motard, E., et al. (2022). Wildlife predation by dogs in Madagascar. Biotropica, 54, 181–190. https://doi.org/10.1111/btp.13049",3,3,3,3
+Environmental,"A study of fragmented landscapes found land ownership subdivision most strongly affected native mesocarnivores, alongside some dog effects.","Galvez, N., Infante, J., Grimau, L., et al. (2021). Land-use and domestic dogs shape native mesocarnivore occurrence. Journal of Applied Ecology, 58, 2962–2974. https://doi.org/10.1111/1365-2664.14026",2,2,3,2
+Environmental,"Free-ranging dogs in Brazilian protected areas chased, killed, or competed with at least 26 native species.","Guedes, J. R., et al. (2021). Free-ranging dogs in protected areas: A threat to Brazilian mammals? Animal Biodiversity and Conservation, 44(1), 45–58. https://doi.org/10.32800/abc.2021.44.0045",2,3,3,2
+Environmental,"In a tropical Colombian city, parasite eggs were detected in 38.1% of examined uncollected dog feces samples.","Alcántara-Pachón, J. L., Trujillo-González, J. M., Torres-Mora, M. A., & Jiménez Ballesta, R. (2026). Uncollected dog feces, parasites, and urban environmental health. Hygiene, 6(4), 71. https://doi.org/10.3390/hygiene6040071",3,3,3,3
+Political,"The Philippine rabies plan identifies governance, service delivery, financing, regulation, information, and workforce as program areas.","Department of Health. (2020). National Rabies Prevention and Control Program strategic plan 2020–2025. https://rr-asia.woah.org/app/uploads/2020/03/final-mtp-rabies_philippines.pdf",3,4,3,3
+Political,"A WOAH review recommended stronger dog census data and performance indicators for the Philippines' rabies-control programme.","World Organisation for Animal Health. (2021). AHG evaluation of the official control programme for dog-mediated rabies in the Philippines. https://www.woah.org/app/uploads/2021/05/a-scad-feb2021.pdf",3,4,3,3
+Political,"A 2026 JICA–DOH agreement targets rabies training in 90% of target offices and surveillance-system use in 60% of target provinces.","Japan International Cooperation Agency. (2026, April 23). JICA and DOH sign agreement to strengthen nationwide rabies response. https://www.jica.go.jp/english/overseas/philippine/information/press/2026/JICADOHRabiesResponse.html",3,3,3,3
+Political,"Davao disaster officials planned animal-inclusive evacuation policy and pilot training modules for local governments.","Philippine Information Agency. (2025, March 19). Davao to include animals in disaster evacuation plans. https://pia.gov.ph/news/davao-to-include-animals-in-disaster-evacuation-plans/",2,2,3,2
+Political,"The 2024 national disaster response plan includes pre-emptive evacuation arrangements for communities, livestock, and pets.","National Disaster Risk Reduction and Management Council. (2024). National disaster response plan 2024. https://ndrrmc.gov.ph/attachments/article/4125/National_Disaster_Response_Plan_NDRP_2024.pdf",2,3,3,2
+Legal,"The Anti-Rabies Act assigns local governments duties in the national rabies programme and provides for a central rabies information system.","Republic Act No. 9482. (2007). Anti-Rabies Act of 2007. https://lawphil.net/statutes/repacts/ra2007/ra_9482_2007.html",3,4,2,3
+Legal,"The Anti-Rabies Act requires dog registration and vaccination, restraint in public, and responsible care by owners.","Republic Act No. 9482. (2007). Anti-Rabies Act of 2007. https://lawphil.net/statutes/repacts/ra2007/ra_9482_2007.html",3,3,2,3
+Legal,"Philippine animal-welfare law includes abandonment and neglect among prohibited acts against animals.","Republic Act No. 10631. (2013). An Act amending certain sections of Republic Act No. 8485. https://lawphil.net/statutes/repacts/ra2013/ra_10631_2013.html",3,3,2,3
+Legal,"The Data Privacy Act requires transparency, legitimate purpose, and proportionality in personal-data processing.","Republic Act No. 10173. (2012). Data Privacy Act of 2012. https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,2,4
+Legal,"NPC guidance says legitimate-interest processing must have a clear purpose, be necessary, and balance data-subject rights.","National Privacy Commission. (2023). NPC Circular No. 2023-07: Guidelines on legitimate interest. https://privacy.gov.ph/wp-content/uploads/2024/01/NPC-Circular-No.-2023-07_Guidelines-on-Legitimate-Interest_13-December-2023.pdf",4,4,3,4
+Ethical,"WOAH recommends dog-population management that protects animal health and welfare, including for dogs without owners.","World Organisation for Animal Health. (2024). Dog population management (Terrestrial Animal Health Code, Ch. 7.7). https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_aw_stray_dog.htm",4,4,3,3
+Ethical,"WOAH guidance calls for dog handling and capture methods that avoid unnecessary distress and injury.","World Organisation for Animal Health. (2024). Dog population management (Terrestrial Animal Health Code, Ch. 7.7). https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_aw_stray_dog.htm",3,4,2,3
+Ethical,"ICAM guidance states dog-population management is not humane when indiscriminate killing is used as the sole measure.","ICAM Coalition. (2024). Humane dog population management guidance (rev. 2024). https://www.icam-coalition.org/wp-content/uploads/2019/09/ICAM-Humane-DPM-EN_REV-2024-Web.pdf",4,4,2,3
+Ethical,"A small rehabilitation study found that some unsocialised stray dogs showed potential to develop sociability.","Casaca, M., Morello, G. M., Magalhães, T., Olsson, I. A. S., & Vieira de Castro, A. C. (2022). Is there hope beyond fear? Applied Animal Behaviour Science, 253, 105671. https://doi.org/10.1016/j.applanim.2022.105671",3,3,3,2
+Ethical,"Research shows a single location point can be linked with public datasets to infer sensitive household or personal attributes.","Malekzadeh, M., Kestens, Y., Blanford, J. I., Mostafavi, M. A., Kim, E.-K., & McKenzie, G. (2026). Ethical guidelines for geoprivacy. International Journal of Health Geographics, 25(1), 23. https://doi.org/10.1186/s12942-026-00460-y",5,5,3,4
+```
